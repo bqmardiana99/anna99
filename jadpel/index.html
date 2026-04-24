@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>APLIKASI BANTU JADWAL PELAJARAN</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="pragma" content="no-cache" />
+    <meta http-equiv="expires" content="-1" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="img/logo.jpg" alt="Logo Sekolah">
+        <h1>MADRASAH ALIYAH ITTIHADIL UMMAH MATARAM</h1>
+        <h2>APLIKASI BANTU JADWAL PELAJARAN</h2>
+    </div>
+    <div id="loginBox">
+        <b>Login Guru</b><br><br>
+
+        Nama / ID Guru:
+        <input id="user" placeholder="Contoh: 7 atau nama lengkap">
+
+        PIN:
+        <input id="pin" type="password" placeholder="Masukkan PIN">
+
+        <button onclick="login()">Login</button>
+    </div>
+        
+
+        <div id="app" style="display:none">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+                
+                <ul>
+                    <li onclick="window.scrollTo(0,0)">Dashboard</li>
+                    <li onclick="exportPDF()">Export PDF</li>
+                    <li onclick="window.print()">Cetak</li>
+                    <li onclick="resetData()">Reset</li>
+                    <li onclick="logout()">Logout</li>
+                </ul>
+            </div>
+
+            <!-- MAIN -->
+            <div class="main">
+                
+                <!-- TOPBAR -->
+                <div class="topbar">
+                    <div>
+                        <b id="userName"></b><br>
+                        <small id="userId"></small>
+                    </div>
+                </div>
+
+                <!-- CONTENT -->
+                <div class="content">
+                    <div id="tables"></div>
+                </div>
+
+            </div>
+        </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+<script src="js/jadwalenc.js"></script>
+</body>
+</html>

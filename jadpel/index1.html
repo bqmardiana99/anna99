@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>APLIKASI BANTU JADWAL PELAJARAN</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="pragma" content="no-cache" />
+	<meta http-equiv="expires" content="-1" />
+	<link rel="icon" href="favicon.ico" />
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+	<h2>Jadwal Sekolah</h2>
+
+	<div id="loginBox">
+	    <b>Login Guru</b><br><br>
+
+	    Nama / ID Guru:
+	    <input id="user" placeholder="Contoh: 7 atau nama lengkap">
+
+	    PIN:
+	    <input id="pin" type="password" placeholder="Masukkan PIN">
+
+	    <button onclick="login()">Login</button>
+	</div>
+
+	<div id="app" style="display:none">
+	    <button onclick="exportPDF()">Export PDF</button>
+	    <button onclick="resetData()">Reset</button>
+	    <button onclick="window.print()">Cetak</button>
+	    <div id="tables"></div>
+	</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+<script src="js/jadwal.js"></script>
+</body>
+</html>
